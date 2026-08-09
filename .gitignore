@@ -1,0 +1,24 @@
+# Secrets -- never commit
+.env
+*.env
+
+# Raw Kaggle data (683MB+) and derived parquet -- regenerate locally, see README
+raw_data/
+data/*.parquet
+
+# Trained model binaries and scored artifacts -- regenerate via train_layer1.py
+models/*.joblib
+models/*.cbm
+models/*.parquet
+models/*.jsonl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# CatBoost / training scratch
+src/catboost_info/
+*.log
+train_log.txt
